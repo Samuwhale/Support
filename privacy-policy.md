@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: 2026-09-29
+Effective date: 2026-12-23
 
 This policy applies to iOS apps made by Samuel Spithorst, including Rolless, Pitch Please, and Oekelino.
 
@@ -18,9 +18,11 @@ Rolless stores cleanup state and app preferences on your device.
 
 ## Pitch Please
 
-Pitch Please provides music practice tools, including a tuner, vocal pitch tracking, metronome, note reading, and piano reference.
+Pitch Please includes a tuner, vocal monitor, metronome, note reading, piano reference tones and ear training.
 
-Pitch Please uses microphone access when you use tuning or vocal pitch features. Audio is processed on your device to estimate pitch. Pitch Please does not upload microphone audio to a server controlled by Samuel Spithorst.
+Pitch Please uses the microphone for tuning, vocal practice and singing exercises. It analyzes pitch on your device. In version 2.5, Vocal monitor records audio locally so you can replay your last take. If you save a take, the app stores its name, audio and pitch data on your iPhone. To delete it, open Takes and swipe left on the recording. Pitch Please does not upload these recordings.
+
+During hands-free ear training, questions and answers can keep playing when the screen is locked. Sing it back uses the microphone for pitch feedback. Tap End to stop the session.
 
 Pitch Please offers optional in-app purchases through Apple's StoreKit system. Apple handles purchase processing, subscription management, refunds, and billing. Pitch Please receives purchase entitlement information from Apple to unlock premium features.
 
@@ -78,7 +80,7 @@ This policy may be updated when app features, third-party services, or legal req
 
 # Privacybeleid
 
-Ingangsdatum: 2026-09-29
+Ingangsdatum: 2026-12-23
 
 Dit beleid geldt voor iOS-apps van Samuel Spithorst, waaronder Rolless, Pitch Please en Oekelino.
 
@@ -96,9 +98,11 @@ Rolless bewaart opruimstatus en appvoorkeuren op je apparaat.
 
 ## Pitch Please
 
-Pitch Please biedt hulpmiddelen voor muziekoefening, waaronder een stemapparaat, zangtoonhoogte, metronoom, noten lezen en pianoreferentie.
+Pitch Please bevat een stemapparaat, een zangmonitor, een metronoom, oefeningen om noten te lezen, pianotonen en gehoortraining.
 
-Pitch Please gebruikt microfoontoegang wanneer je stem- of toonhoogtefuncties gebruikt. Audio wordt op je apparaat verwerkt om toonhoogte te schatten. Pitch Please uploadt microfoonaudio niet naar een server van Samuel Spithorst.
+Pitch Please gebruikt de microfoon om je instrument te stemmen en voor zangoefeningen en gehoortraining waarbij je zingt. De app analyseert je toonhoogte op je toestel. In versie 2.5 neemt Vocal monitor lokaal geluid op zodat je je laatste opname kunt terugluisteren. Als je een opname bewaart, slaat de app de naam, het geluid en de toonhoogtegegevens op je iPhone op. Open Takes en veeg naar links over de opname om die te verwijderen. Pitch Please uploadt deze opnames niet.
+
+Bij handsfree gehoortraining kun je vragen en antwoorden blijven horen met een vergrendeld scherm. Sing it back gebruikt de microfoon voor feedback op je toonhoogte. Tik op End om de sessie te stoppen.
 
 Pitch Please biedt optionele in-app aankopen via Apple's StoreKit-systeem. Apple verwerkt aankopen, abonnementen, terugbetalingen en facturering. Pitch Please ontvangt aankooprechten van Apple om premiumfuncties te ontgrendelen.
 
